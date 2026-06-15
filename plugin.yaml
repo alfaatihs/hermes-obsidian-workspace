@@ -1,0 +1,32 @@
+name: agent-workspace
+version: 0.1.0
+description: Obsidian vault integration for Hermes agents — read, write, search, bootstrap, and coordinate through a shared filesystem.
+author: alfaatihs
+hermes_version: ">=1.0.0"
+
+provides_tools:
+  - workspace_read
+  - workspace_write
+  - workspace_search
+  - workspace_list
+  - workspace_bootstrap
+  - workspace_log
+  - workspace_daily_log
+
+toolsets:
+  workspace:
+    description: Agent Workspace vault tools
+    tools:
+      - workspace_read
+      - workspace_write
+      - workspace_search
+      - workspace_list
+      - workspace_bootstrap
+      - workspace_log
+      - workspace_daily_log
+
+config:
+  vault_root:
+    type: path
+    default: ~/.hermes/agent-workspace
+    description: Path to the Obsidian vault root
